@@ -29,21 +29,25 @@
 
 ### 1.3 Identifying client's objectives
 Step 1:Prepare a list of design objectives.
+
 |Sl.no|Objectives|
 |-|-|
-|1.|Machine should be semi_automatic|
+|1.|Machine should be semi-automatic|
 |2.|Machine should be portable|
 |3.|Machine should be user friendly|
+
 
 **Problem definition version 1.1**:Design a semi-automatic gaming machine,which is portable and user-friendly.
 
 ### 1.4 Identifying constraints
 Step 1:Prepare a design constraint.
+
 |Sl.no|Constraints|
+|-|-|
 |1.|Machine should be less weighted|
-|2.|Dimensions of the machine should be    |
-|3.|Dimensions of the car should be    |
-|4.|Number of levels in the game should be    |
-|5.|Cost of the machine should be   |
+|2.|Dimensions of the machine should be|
+|3.|Dimensions of the car should be|
+|4.|Number of levels in the game should be|
+|5.|Cost of the machine should be|
 
 **Problem defintion version 1.2**:Design a semi-automatic gaming machine,which is portable and user friendly.
