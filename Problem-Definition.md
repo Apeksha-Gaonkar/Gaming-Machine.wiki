@@ -40,7 +40,7 @@ Step 1:Prepare a list of design objectives.
 **Problem definition version 1.1**:Design a semi-automatic gaming machine,which is portable and user-friendly.
 
 ### 1.4 Identifying constraints
-Step 1:Prepare a design constraint.
+Step 1:Prepare a list of design constraints.
 
 |Sl.no|Constraints|
 |-|-|
@@ -50,4 +50,21 @@ Step 1:Prepare a design constraint.
 |4.|Number of levels in the game should be|
 |5.|Cost of the machine should be|
 
-**Problem defintion version 1.2**:Design a semi-automatic gaming machine,which is portable and user friendly.
+**Problem definition version 1.2**:Design a semi-automatic gaming machine,which is portable and user friendly.
+
+### 1.5 Establish the functions
+Step 1:Prepare a list of design functions.
+
+|Sl.no|Functions|
+|-|-|
+|1.|   |
+|3.|   |
+|4.|   |
+|5.|   |
+|6.|   |
+|7.|   |
+|8.|   |
+|9.|   |
+|10.|   |
+
+**Problem definition version 1.3**:
